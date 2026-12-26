@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use BW-FRAUD-PRISM in your research or commercial banking systems, please cite this work."
+title: "BW-FRAUD-PRISM: Strictly Causal Temporal Risk-Drift Encoding, Multi-Family Logit-Prior Stacking, and Mondrian Conformal FCA Fairness on the Official NeurIPS 2022 Feedzai Bank Account Fraud Suite"
+authors:
+  - family-names: "Coleman"
+    given-names: "Theo"
+    affiliation: "BespokeWorks AI Ltd"
+date-released: "2026-12-26"
+url: "https://github.com/c1theo/BW-FRAUD-PRISM"
+license: "MIT"
